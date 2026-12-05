@@ -37,7 +37,7 @@ export default function HomePage() {
             href: "#services"
           }}
           secondaryButton={{
-            text: "Get in touch",
+            text: "LET'S TALK",
             href: "#contact"
           }}
           scrollLabel="Scroll to enter"
