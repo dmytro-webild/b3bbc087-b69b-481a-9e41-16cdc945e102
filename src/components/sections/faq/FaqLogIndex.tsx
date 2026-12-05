@@ -87,12 +87,12 @@ const FaqLogIndex = ({ label = "Questions", title = "Before we start", button, i
                   type="button"
                   aria-expanded={isOpen}
                   onClick={() => setOpen(isOpen ? -1 : index)}
-                  className="grid w-full grid-cols-[auto_1fr_auto] items-start gap-x-[clamp(1rem,2.5vw,2.5rem)] py-[clamp(1.25rem,2vw,1.75rem)] text-left"
+                  className="grid w-full grid-cols-[auto_1fr_auto] items-start gap-x-[clamp(0.75rem,2.5vw,2.5rem)] py-[clamp(1.25rem,2vw,1.75rem)] text-left"
                 >
-                  <p aria-hidden="true" className={cn("whitespace-nowrap pt-[0.35em] font-mono text-[length:var(--text-label)] uppercase leading-none transition-colors duration-300", isOpen ? "text-accent" : "text-muted-foreground")}>
+                  <p aria-hidden="true" className={cn("whitespace-nowrap pt-[0.25em] font-mono text-[length:var(--text-label)] uppercase leading-none transition-colors duration-300", isOpen ? "text-accent" : "text-muted-foreground")}>
                     {`Q ${String(index + 1).padStart(2, "0")}`}
                   </p>
-                  <h3 className="text-balance text-[length:var(--text-h3)] leading-[1.2] tracking-[-0.02em] [overflow-wrap:anywhere]">{item.title}</h3>
+                  <h3 className="text-balance text-[length:clamp(1.125rem,0.95rem+0.8vw,1.5rem)] leading-[1.25] tracking-[-0.02em] [overflow-wrap:anywhere] lg:text-[length:var(--text-h3)] lg:leading-[1.2]">{item.title}</h3>
                   <motion.svg
                     aria-hidden="true"
                     viewBox="0 0 16 16"

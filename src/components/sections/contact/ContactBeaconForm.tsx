@@ -112,7 +112,7 @@ const ContactBeaconForm = ({
         </div>
 
         <div className="flex flex-col gap-3">
-          <div className="kit-card relative flex min-h-[20rem] flex-1 p-3">
+          <div className="kit-card relative flex min-h-[14rem] flex-1 p-3 sm:min-h-[20rem]">
             <motion.div
               initial={reduce ? false : { scale: 1.06, opacity: 0 }}
               whileInView={{ scale: 1, opacity: 1 }}

@@ -78,7 +78,7 @@ const Card = ({ item, index, total, progress }: CardProps) => {
           </motion.div>
           <div className="flex flex-col gap-[0.625rem] lg:gap-[1rem]">
             {item.category && <p className="text-[length:var(--text-label)] uppercase leading-none text-muted-foreground">{item.category}</p>}
-            <h3 className="max-w-[16em] text-balance text-[length:var(--text-h3)] leading-[1.1] [overflow-wrap:anywhere] lg:text-[length:var(--text-h2)] lg:leading-[1.05]">{item.title}</h3>
+            <h3 className="max-w-[18em] text-balance text-[length:clamp(1.125rem,1rem+1.2vw,1.625rem)] leading-[1.15] [overflow-wrap:anywhere] lg:text-[length:var(--text-h2)] lg:leading-[1.05]">{item.title}</h3>
           </div>
         </div>
         {!still && <motion.div aria-hidden="true" style={{ opacity: dim }} className="pointer-events-none absolute inset-0 z-[3] bg-black" />}

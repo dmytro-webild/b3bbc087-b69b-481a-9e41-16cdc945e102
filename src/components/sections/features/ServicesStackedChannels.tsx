@@ -54,12 +54,12 @@ const ChannelLine = ({ item, index, progress, reduce }: ChannelLineProps) => {
       <p aria-hidden={item.channel ? undefined : true} className="font-mono text-[length:var(--text-label)] uppercase leading-none text-muted-foreground lg:justify-self-start">{channel}</p>
       <motion.h3
         style={reduce ? undefined : { x }}
-        className="max-w-full text-balance text-center text-[length:var(--text-h1)] uppercase leading-[0.92] will-change-transform [overflow-wrap:anywhere]"
+        className="max-w-full text-balance text-center text-[length:clamp(1.25rem,1rem+2.5vw,2.5rem)] uppercase leading-[1.05] will-change-transform [overflow-wrap:anywhere] lg:text-[length:var(--text-h1)] lg:leading-[0.92]"
       >
         {item.title}
       </motion.h3>
       {item.description && (
-        <p className="max-w-[22rem] text-balance text-center text-[length:var(--text-small)] leading-[1.45] text-muted-foreground lg:justify-self-end lg:text-right">
+        <p className="max-w-[22rem] px-2 text-balance text-center text-[length:var(--text-small)] leading-[1.45] text-muted-foreground lg:px-0 lg:justify-self-end lg:text-right">
           {item.description}
         </p>
       )}

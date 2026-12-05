@@ -131,11 +131,11 @@ const HeroSplitHorizon = ({
           </motion.div>
         )}
         <div className="relative mx-auto h-full w-[var(--container)]">
-          <h1 className="absolute left-0 top-[clamp(5rem,4.3rem+2.6vw,6.75rem)] max-w-full text-[length:clamp(2.75rem,1.83rem+4.22vw,5.75rem)] font-normal leading-[0.93] tracking-[-0.035em]">
+          <h1 className="absolute left-0 top-[clamp(4.5rem,3.8rem+2.6vw,6.75rem)] max-w-full text-[length:clamp(2.25rem,1.5rem+3.5vw,5.75rem)] font-normal leading-[0.93] tracking-[-0.035em]">
             {lines.map((line, index) => (
               <motion.div key={index} style={{ x: line.x, opacity: linesOpacity } as unknown as MotionStyle} className="will-change-transform">
                 <div className="-mb-[0.15em] overflow-hidden pb-[0.15em]">
-                  <motion.div {...rise(line.delay)} className="text-balance">
+                  <motion.div {...rise(line.delay)} className="text-balance [overflow-wrap:anywhere]">
                     {line.text}
                   </motion.div>
                 </div>
@@ -145,7 +145,7 @@ const HeroSplitHorizon = ({
 
           <motion.div
             style={{ opacity: fallOpacity, y: fallY } as unknown as MotionStyle}
-            className="absolute inset-x-0 bottom-[clamp(1.5rem,5svh,3rem)] flex flex-col-reverse gap-[1.5rem] lg:flex-row lg:items-end lg:justify-between"
+            className="absolute inset-x-0 bottom-[clamp(1.25rem,4svh,3rem)] flex flex-col-reverse gap-[1.25rem] lg:flex-row lg:items-end lg:justify-between"
           >
             {(primaryButton || secondaryButton) && (
               <motion.div {...fade(0.55)} className="grid grid-cols-2 gap-[0.5rem] lg:flex lg:flex-wrap">
@@ -172,7 +172,7 @@ const HeroSplitHorizon = ({
               {scrollLabel && <p className="whitespace-nowrap text-[length:var(--text-label)] uppercase leading-none text-muted-foreground">{scrollLabel}</p>}
             </motion.div>
 
-            <div className="flex w-[min(100%,13.5rem)] flex-col gap-[1rem] lg:ml-auto lg:w-[clamp(14.5rem,16.5vw,17rem)]">
+            <div className="flex w-full max-w-[20rem] flex-col gap-[0.75rem] sm:max-w-[22rem] lg:ml-auto lg:w-[clamp(14.5rem,16.5vw,17rem)]">
               {readout && (
                 <motion.div {...fade(0.4)} className="relative grid grid-cols-[auto_minmax(0,1fr)] border border-foreground/15 bg-background/60">
                   <CornerTicks show={go} delay={0.2} size="0.5rem" />
@@ -189,7 +189,7 @@ const HeroSplitHorizon = ({
                 </motion.div>
               )}
               {description && (
-                <motion.p {...fade(0.5)} className="text-justify text-[length:clamp(0.9375rem,0.9rem+0.12vw,1.0625rem)] leading-[1.2] text-foreground/85">
+                <motion.p {...fade(0.5)} className="text-left text-[length:clamp(0.875rem,0.85rem+0.12vw,1rem)] leading-[1.35] text-foreground/85 lg:text-justify">
                   {description}
                 </motion.p>
               )}
