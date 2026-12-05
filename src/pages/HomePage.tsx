@@ -187,43 +187,43 @@ export default function HomePage() {
               title: "Bharuch Search Keyword Experiment",
               category: "Search Test",
               meta: "Ranked in 48 Hours • N 21.70 / E 72.99",
-              imageSrc: "photo://surreal cgi dark obsidian monolith in deep space floating glowing sapphire blue light",
-              imageAlt: "Surreal CGI dark obsidian monolith floating in space with sapphire blue ambient light"
+              imageSrc: "https://img.b2bpic.net/free-photo/modern-home-office-with-desktop-pc-monitor-displaying-business-analytics_482257-130255.jpg",
+              imageAlt: "surreal cgi dark obsidian monolith in deep space floating glowing sapphire blue light"
             },
             {
               title: "Generative Engine & AEO Schema Test",
               category: "AEO Optimization",
               meta: "Organic Citation Node",
-              imageSrc: "photo://brutalist black stone architecture dramatic shadow dark starry night sky",
-              imageAlt: "Brutalist black monolith architecture against dark starry night sky"
+              imageSrc: "https://img.b2bpic.net/free-photo/famous-canadian-museum-history-touching-magical-night-sky-gatineau-canada_181624-13315.jpg",
+              imageAlt: "Famous Canadian Museum of History touching the magical night sky in Gatineau, Canada"
             },
             {
               title: "High-CRO Funnel & 3D Web Architecture",
               category: "Web Engineering",
               meta: "Custom Lead Capture Engine",
-              imageSrc: "photo://experimental editorial high fashion portrait dark sapphire lighting silver glow",
-              imageAlt: "Experimental editorial shot with sapphire blue lighting and silver highlights"
+              imageSrc: "https://img.b2bpic.net/free-photo/fashion-portrait-stunning-sexy-young-blonde-woman-with-trendy-braids-sparkling-bra-net-top-she-is-holding-peace-sign-by-eye-making-pouting-lips-bright-blue-red-light_132075-13269.jpg",
+              imageAlt: "Fashion portrait of stunning sexy young blonde woman with trendy braids and sparkling bra under the net top She is holdi"
             },
             {
               title: "Multi-Regional Paid Media Strategy",
               category: "Paid Media",
               meta: "Dubai • London • US Acquisition",
-              imageSrc: "photo://abstract quantum light motion trails deep navy blue dark background",
-              imageAlt: "Abstract quantum light motion trails in deep sapphire blue"
+              imageSrc: "https://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301533.jpg",
+              imageAlt: "Optical fiber background"
             },
             {
               title: "Obsidian Brand System & Digital Identity",
               category: "Brand Strategy",
               meta: "Global Positioning",
-              imageSrc: "photo://3d abstract geometric obsidian glass prism dark space light refraction",
-              imageAlt: "3D abstract geometric obsidian glass prism in dark space"
+              imageSrc: "https://img.b2bpic.net/free-photo/3d-rendering-neon-triangle_23-2151293920.jpg",
+              imageAlt: "3d rendering of neon triangle"
             },
             {
               title: "Algorithmic Email & Outreach Engine",
               category: "Growth Automation",
               meta: "High-Intent Direct Channels",
-              imageSrc: "photo://futuristic brutalist interior dark monochrome stone midnight atmosphere",
-              imageAlt: "Futuristic brutalist interior with dark stone and midnight blue ambient glow"
+              imageSrc: "https://img.b2bpic.net/free-photo/low-angle-view-skylight-hong-kong-residential-old-architecture_181624-43487.jpg",
+              imageAlt: "Low angle view of the skylight in Hong Kong Residential old architecture"
             }
           ]}
         />
@@ -243,40 +243,40 @@ export default function HomePage() {
               quote: "Their approach to digital growth is unlike anything I have seen. Swiss precision with real creative heart and dark luxury aesthetics.",
               name: "Leah Price",
               role: "Founder, E-Com",
-              imageSrc: "photo://editorial portrait confident female founder dark luxury sapphire lighting studio",
-              imageAlt: "Editorial portrait of female founder in dark luxury studio"
+              imageSrc: "https://img.b2bpic.net/free-photo/shallow-focus-shot-attractive-blonde-hair-caucasian-female-posing-camera_181624-55009.jpg",
+              imageAlt: "Shallow focus shot of an attractive blonde hair Caucasian female posing at camera"
             },
             {
               client: "Apex Software",
               quote: "Velocity Thrust transformed our organic strategy in weeks. Truly exceptional technical SEO and AEO results.",
               name: "Tyler Graham",
               role: "CEO, SaaS",
-              imageSrc: "photo://editorial portrait thoughtful male CEO elegant black suit dark background",
-              imageAlt: "Editorial portrait of male CEO in elegant black suit"
+              imageSrc: "https://img.b2bpic.net/free-photo/closeup-serious-business-leader-looking-upwards_1262-4830.jpg",
+              imageAlt: "Closeup of Serious Business Leader Looking Upwards"
             },
             {
               client: "Lumina Studio",
               quote: "Immersive 3D design that does not sacrifice technical performance. A rare balance in modern creative agencies.",
               name: "Priya Okafor",
               role: "Creative Director",
-              imageSrc: "photo://editorial portrait creative director woman dark moody studio aesthetic",
-              imageAlt: "Editorial portrait of creative director woman in dark studio"
+              imageSrc: "https://img.b2bpic.net/free-photo/abstract-portrait-with-light-effects_23-2151118206.jpg",
+              imageAlt: "Abstract portrait with light effects"
             },
             {
               client: "Kensington Goods",
               quote: "We saw immediate impact from their conversion strategy and paid ads engine. Thorough, analytical, and visually stunning.",
               name: "Owen Hughes",
               role: "Owner, Retail",
-              imageSrc: "photo://editorial portrait stylish businessman dark graphite background high contrast",
-              imageAlt: "Editorial portrait of stylish businessman on dark background"
+              imageSrc: "https://img.b2bpic.net/free-photo/studio-portrait-bearded-male-with-crossed-arms-dressed-blue-jacket-grey-vignette-background_613910-20111.jpg",
+              imageAlt: "Studio portrait of bearded male with crossed arms, dressed in a blue jacket over grey vignette background."
             },
             {
               client: "Verde Living",
               quote: "The creative and technical engineering align perfectly. Our brand voice and digital revenue lead the market.",
               name: "Chloe Shaw",
               role: "Founder, Wellness",
-              imageSrc: "photo://editorial portrait young tech founder dark midnight atmosphere",
-              imageAlt: "Editorial portrait of young tech founder in dark studio"
+              imageSrc: "https://img.b2bpic.net/free-photo/young-scholar-focuses-intently-her-exam-preparations-campus-library_482257-117877.jpg",
+              imageAlt: "Young scholar focuses intently on her exam preparations in the campus library"
             }
           ]}
         />
@@ -354,8 +354,8 @@ export default function HomePage() {
           ]}
           submitText="Submit inquiry"
           successText="Inquiry received. We reply shortly."
-          imageSrc="photo://brutalist black glass architectural facade deep space stars background"
-          imageAlt="Brutalist black glass architectural facade with deep space stars background"
+          imageSrc="https://img.b2bpic.net/free-photo/abstract-city-building-shadows_23-2149283251.jpg"
+          imageAlt="Abstract city building shadows"
           meta="Global digital performance studio"
           sendingText="Sending inquiry..."
           errorText="Submission failed. Please try again."
