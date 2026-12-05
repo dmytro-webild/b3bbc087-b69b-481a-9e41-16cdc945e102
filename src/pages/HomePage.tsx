@@ -187,8 +187,8 @@ export default function HomePage() {
               title: "Bharuch Search Keyword Experiment",
               category: "Search Test",
               meta: "Ranked in 48 Hours • N 21.70 / E 72.99",
-              imageSrc: "https://img.b2bpic.net/free-photo/modern-home-office-with-desktop-pc-monitor-displaying-business-analytics_482257-130255.jpg",
-              imageAlt: "surreal cgi dark obsidian monolith in deep space floating glowing sapphire blue light"
+              imageSrc: "https://img.b2bpic.net/free-photo/trans-man-work-with-laptop_23-2149409845.jpg",
+              imageAlt: "Trans man at work with laptop"
             },
             {
               title: "Generative Engine & AEO Schema Test",
