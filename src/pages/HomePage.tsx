@@ -92,8 +92,8 @@ export default function HomePage() {
           title="Structures aligned to your stage"
           items={[
             {
-              title: "Launch",
-              price: "Stage 1",
+              title: "STAGE 1",
+              price: "LAUNCH",
               period: "per phase",
               description: "Core technical setup and search indexing foundations.",
               features: [
@@ -120,8 +120,8 @@ export default function HomePage() {
               }
             },
             {
-              title: "Accelerate",
-              price: "Stage 2",
+              title: "STAGE 2",
+              price: "ACCELERATE",
               period: "per phase",
               description: "Rapid visibility cycles and multi-channel traffic growth.",
               features: [
@@ -148,8 +148,8 @@ export default function HomePage() {
               }
             },
             {
-              title: "Scale",
-              price: "Stage 3",
+              title: "STAGE 3",
+              price: "SCALE",
               period: "per phase",
               description: "Comprehensive funnel engineering and analytics performance tuning.",
               features: [
