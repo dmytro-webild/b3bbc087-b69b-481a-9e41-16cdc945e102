@@ -22,7 +22,7 @@ export default function HomePage() {
         <HeroSplitHorizon
           titleTop="Digital Growth"
           titleBottom="Creative Tech"
-          description="We build high-performance digital strategies and dark luxury web experiences for global brands."
+          description="We connect marketing, technology and AI into growth systems that attract customers, convert opportunities and scale your business."
           readout={{
             value: "Est. 2024",
             label: "Precision engineering for ambitious enterprises"
