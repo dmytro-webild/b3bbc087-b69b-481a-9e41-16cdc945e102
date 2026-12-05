@@ -11,9 +11,7 @@ import LoaderCrosshairLock from "@/components/loaders/LoaderCrosshairLock";
 export default function HomePage() {
   return (
     <>
-      <TerrainDotStage
-
-      />
+      <TerrainDotStage />
 
       <LoaderCrosshairLock
         brand="Velocity Thrust"
@@ -24,13 +22,13 @@ export default function HomePage() {
         <HeroSplitHorizon
           titleTop="Digital Growth"
           titleBottom="Creative Tech"
-          description="We build high-performance digital strategies to grow your company digitally."
+          description="We build high-performance digital strategies and dark luxury web experiences for global brands."
           readout={{
             value: "Est. 2024",
-            label: "Precision growth for ambitious brands"
+            label: "Precision engineering for ambitious enterprises"
           }}
           beacon={{
-            label: "Global Node",
+            label: "Global Operations Node",
             coordinates: "N 25.20 / E 55.27",
             elevation: 15
           }}
@@ -42,7 +40,7 @@ export default function HomePage() {
             text: "Get in touch",
             href: "#contact"
           }}
-          scrollLabel="Scroll to explore"
+          scrollLabel="Scroll to enter"
           introDelay={1.6}
         />
       </div>
@@ -50,37 +48,37 @@ export default function HomePage() {
       <div id="services" data-webild-section="ServicesStackedChannels" data-webild-section-id="ServicesStackedChannels-1" data-section="services" className="relative z-10" data-terrain="valley">
         <ServicesStackedChannels
           label="Capabilities"
-          title="Technical performance meets creativity"
+          title="Technical performance meets dark luxury"
           items={[
             {
-              title: "SEO 2.0",
-              description: "Optimization for Google, answer engines, and AI search.",
+              title: "SEO 2.0 (SEO/AEO/GEO)",
+              description: "Generative engine optimization and algorithm-proof search authority.",
               channel: "CH 01"
             },
             {
-              title: "PAID ADS",
-              description: "Google and Meta campaigns driven by clear intent.",
+              title: "PAID MEDIA ENGINE",
+              description: "Precision Meta and Google acquisition channels driven by conversion intent.",
               channel: "CH 02"
             },
             {
-              title: "SOCIAL CONTENT",
-              description: "Editorial visual media and strategic brand positioning.",
+              title: "EDITORIAL & CONTENT",
+              description: "Surreal visual media, CGI product showcases, and editorial writing.",
               channel: "CH 03"
             },
             {
-              title: "WEB DESIGN",
-              description: "Fast web platforms optimized to convert high intent leads.",
+              title: "WEBSITE DESIGN & CRO",
+              description: "Immersive 3D platforms built with brutalist precision to maximize conversion.",
               channel: "CH 04"
             },
             {
-              title: "BRAND STRATEGY",
-              description: "Category positioning for fast-growing digital brands.",
+              title: "BRAND STRATEGY & POSITIONING",
+              description: "Category leadership positioning for fast-scaling digital powerhouses.",
               channel: "CH 05"
             }
           ]}
           note="Engineering authority and scalable revenue pipelines."
           linkButton={{
-            text: "View pricing",
+            text: "View pathways",
             href: "#pricing"
           }}
         />
@@ -89,29 +87,28 @@ export default function HomePage() {
       <div id="pricing" data-webild-section="PricingSpecSheet" data-webild-section-id="PricingSpecSheet-1" data-section="pricing" className="relative z-10" data-terrain="valley">
         <PricingSpecSheet
           label="Pathways"
-          title="Structures aligned to your stage"
+          title="Structures aligned to your growth stage"
           items={[
             {
               title: "STAGE 1",
               price: "LAUNCH",
-              period: "per phase",
-              description: "Core technical setup and search indexing foundations.",
+              description: "Core technical setup, search indexing, and brutalist digital foundations.",
               features: [
                 {
                   label: "Audit",
-                  value: "Technical SEO"
+                  value: "Technical SEO & AEO"
                 },
                 {
                   label: "Build",
-                  value: "UX Website"
+                  value: "UX & 3D Web Core"
                 },
                 {
                   label: "Strategy",
-                  value: "Content Roadmap"
+                  value: "Content Architecture"
                 },
                 {
                   label: "Target",
-                  value: "Search Indexing"
+                  value: "Rapid Search Indexing"
                 }
               ],
               button: {
@@ -122,24 +119,23 @@ export default function HomePage() {
             {
               title: "STAGE 2",
               price: "ACCELERATE",
-              period: "per phase",
-              description: "Rapid visibility cycles and multi-channel traffic growth.",
+              description: "Multi-channel traffic acquisition cycles and generative engine authority.",
               features: [
                 {
                   label: "Audit",
-                  value: "Paid Media"
+                  value: "Paid Media Channel"
                 },
                 {
                   label: "Build",
-                  value: "Content Engine"
+                  value: "Editorial Content Engine"
                 },
                 {
                   label: "Strategy",
-                  value: "Advanced SEO"
+                  value: "Advanced Organic Growth"
                 },
                 {
                   label: "Target",
-                  value: "AEO & Search"
+                  value: "AEO Citation Dominance"
                 }
               ],
               button: {
@@ -150,24 +146,23 @@ export default function HomePage() {
             {
               title: "STAGE 3",
               price: "SCALE",
-              period: "per phase",
-              description: "Comprehensive funnel engineering and analytics performance tuning.",
+              description: "Full-funnel CRO engineering and predictive analytics optimization.",
               features: [
                 {
                   label: "Audit",
-                  value: "CRO Funnel"
+                  value: "Conversion Funnel Architecture"
                 },
                 {
                   label: "Build",
-                  value: "Analytics Engine"
+                  value: "Custom Analytics Engine"
                 },
                 {
                   label: "Strategy",
-                  value: "Full Funnel"
+                  value: "Global Market Dominance"
                 },
                 {
                   label: "Target",
-                  value: "Funnel Tuning"
+                  value: "Maximum Lead Velocity"
                 }
               ],
               button: {
@@ -181,40 +176,54 @@ export default function HomePage() {
 
       <div id="gallery" data-webild-section="GallerySurveyStack" data-webild-section-id="GallerySurveyStack-1" data-section="gallery" className="relative z-10" data-terrain="valley" data-scene>
         <GallerySurveyStack
-          label="Search Proof"
-          title="Performance & Search Field Work"
+          label="Creative Tech & Search Proof"
+          title="Selected Editorial & Technical Field Work"
           linkButton={{
             text: "Engage Growth Team",
             href: "#contact"
           }}
           items={[
             {
-              title: "Bharuch Search Keyword Test",
+              title: "Bharuch Search Keyword Experiment",
               category: "Search Test",
-              meta: "Ranked in 48 Hours",
-              imageSrc: "https://img.b2bpic.net/free-photo/modern-home-office-with-desktop-pc-monitor-displaying-business-analytics_482257-130255.jpg",
-              imageAlt: "Modern home office with desktop PC monitor displaying business analytics"
+              meta: "Ranked in 48 Hours • N 21.70 / E 72.99",
+              imageSrc: "photo://surreal cgi dark obsidian monolith in deep space floating glowing sapphire blue light",
+              imageAlt: "Surreal CGI dark obsidian monolith floating in space with sapphire blue ambient light"
             },
             {
-              title: "Generative Engine Schema Test",
+              title: "Generative Engine & AEO Schema Test",
               category: "AEO Optimization",
-              meta: "Organic Citation",
-              imageSrc: "https://img.b2bpic.net/free-photo/tired-woman-hurting-from-too-much-stress-accumulated-while-coding_482257-116471.jpg",
-              imageAlt: "Tired woman hurting from too much stress accumulated while coding"
+              meta: "Organic Citation Node",
+              imageSrc: "photo://brutalist black stone architecture dramatic shadow dark starry night sky",
+              imageAlt: "Brutalist black monolith architecture against dark starry night sky"
             },
             {
-              title: "High CRO Funnel Architecture",
+              title: "High-CRO Funnel & 3D Web Architecture",
               category: "Web Engineering",
-              meta: "Custom Lead Capture",
-              imageSrc: "https://img.b2bpic.net/free-photo/man-using-laptop-night-top-view-web-banner-with-copy-space_169016-53607.jpg",
-              imageAlt: "Man using laptop at night top view web banner with copy space"
+              meta: "Custom Lead Capture Engine",
+              imageSrc: "photo://experimental editorial high fashion portrait dark sapphire lighting silver glow",
+              imageAlt: "Experimental editorial shot with sapphire blue lighting and silver highlights"
             },
             {
-              title: "Multi Regional Ad Strategy",
+              title: "Multi-Regional Paid Media Strategy",
               category: "Paid Media",
-              meta: "Global Acquisition",
-              imageSrc: "https://img.b2bpic.net/free-photo/businessman-watching-phone-screen-business-evolution-close-up_482257-32836.jpg",
-              imageAlt: "Businessman watching on the phone screen business evolution. Close-up"
+              meta: "Dubai • London • US Acquisition",
+              imageSrc: "photo://abstract quantum light motion trails deep navy blue dark background",
+              imageAlt: "Abstract quantum light motion trails in deep sapphire blue"
+            },
+            {
+              title: "Obsidian Brand System & Digital Identity",
+              category: "Brand Strategy",
+              meta: "Global Positioning",
+              imageSrc: "photo://3d abstract geometric obsidian glass prism dark space light refraction",
+              imageAlt: "3D abstract geometric obsidian glass prism in dark space"
+            },
+            {
+              title: "Algorithmic Email & Outreach Engine",
+              category: "Growth Automation",
+              meta: "High-Intent Direct Channels",
+              imageSrc: "photo://futuristic brutalist interior dark monochrome stone midnight atmosphere",
+              imageAlt: "Futuristic brutalist interior with dark stone and midnight blue ambient glow"
             }
           ]}
         />
@@ -231,43 +240,43 @@ export default function HomePage() {
           items={[
             {
               client: "Vanguard Commerce",
-              quote: "Their approach to digital growth is unlike anything I have seen. Swiss precision with real creative heart.",
+              quote: "Their approach to digital growth is unlike anything I have seen. Swiss precision with real creative heart and dark luxury aesthetics.",
               name: "Leah Price",
               role: "Founder, E-Com",
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-woman-standing-wall_23-2148415941.jpg",
-              imageAlt: "Beautiful woman standing next to wall"
+              imageSrc: "photo://editorial portrait confident female founder dark luxury sapphire lighting studio",
+              imageAlt: "Editorial portrait of female founder in dark luxury studio"
             },
             {
               client: "Apex Software",
-              quote: "Velocity Thrust transformed our organic strategy in weeks. Truly exceptional technical SEO results.",
+              quote: "Velocity Thrust transformed our organic strategy in weeks. Truly exceptional technical SEO and AEO results.",
               name: "Tyler Graham",
               role: "CEO, SaaS",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-brutal-bearded-macho-male-dressed-suit-dark-grey-background_613910-9486.jpg",
-              imageAlt: "Portrait of brutal bearded macho male dressed in a suit over dark grey background."
+              imageSrc: "photo://editorial portrait thoughtful male CEO elegant black suit dark background",
+              imageAlt: "Editorial portrait of male CEO in elegant black suit"
             },
             {
               client: "Lumina Studio",
-              quote: "Immersive design that does not sacrifice technical performance. A rare balance in modern agencies.",
+              quote: "Immersive 3D design that does not sacrifice technical performance. A rare balance in modern creative agencies.",
               name: "Priya Okafor",
               role: "Creative Director",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-confident-businesswoman-office_23-2148452664.jpg",
-              imageAlt: "Portrait of confident businesswoman at the office"
+              imageSrc: "photo://editorial portrait creative director woman dark moody studio aesthetic",
+              imageAlt: "Editorial portrait of creative director woman in dark studio"
             },
             {
               client: "Kensington Goods",
-              quote: "We saw immediate impact from their conversion strategy and paid ads. Extremely thorough and data-focused.",
+              quote: "We saw immediate impact from their conversion strategy and paid ads engine. Thorough, analytical, and visually stunning.",
               name: "Owen Hughes",
               role: "Owner, Retail",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-portrait-thoughtful-stylish-businessman-with-serious-face-elegant-formal-suit-glasses-isolated-dark-background_613910-19543.jpg",
-              imageAlt: "Close-up portrait of a thoughtful stylish businessman with serious face in an elegant formal suit and glasses. Isolated on a dark background."
+              imageSrc: "photo://editorial portrait stylish businessman dark graphite background high contrast",
+              imageAlt: "Editorial portrait of stylish businessman on dark background"
             },
             {
               client: "Verde Living",
-              quote: "The creative and technical engineering align perfectly. Our brand voice is finally being heard.",
+              quote: "The creative and technical engineering align perfectly. Our brand voice and digital revenue lead the market.",
               name: "Chloe Shaw",
               role: "Founder, Wellness",
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-smiling-young-woman-standing-near-window_23-2147857243.jpg",
-              imageAlt: "Side view of smiling young woman standing near the window"
+              imageSrc: "photo://editorial portrait young tech founder dark midnight atmosphere",
+              imageAlt: "Editorial portrait of young tech founder in dark studio"
             }
           ]}
         />
@@ -345,8 +354,8 @@ export default function HomePage() {
           ]}
           submitText="Submit inquiry"
           successText="Inquiry received. We reply shortly."
-          imageSrc="https://img.b2bpic.net/free-photo/close-up-laptop-running-data-insights-empty-dark-office-late-night_482257-130090.jpg"
-          imageAlt="Close up of laptop running data insights in empty dark office late at night"
+          imageSrc="photo://brutalist black glass architectural facade deep space stars background"
+          imageAlt="Brutalist black glass architectural facade with deep space stars background"
           meta="Global digital performance studio"
           sendingText="Sending inquiry..."
           errorText="Submission failed. Please try again."
