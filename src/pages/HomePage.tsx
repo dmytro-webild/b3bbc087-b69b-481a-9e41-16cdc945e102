@@ -48,7 +48,7 @@ export default function HomePage() {
       <div id="services" data-webild-section="ServicesStackedChannels" data-webild-section-id="ServicesStackedChannels-1" data-section="services" className="relative z-10" data-terrain="valley">
         <ServicesStackedChannels
           label="Capabilities"
-          title="Technical performance meets dark luxury"
+          title="EVERYTHING IT TAKES TO BUILD A BRAND AND GROW IT"
           items={[
             {
               title: "SEO 2.0 (SEO/AEO/GEO)",
