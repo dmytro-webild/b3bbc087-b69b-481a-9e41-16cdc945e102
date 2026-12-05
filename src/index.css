@@ -1,5 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=Familjen+Grotesk:wght@400;500&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=Syne:wght@400;500;600;700;800&family=Martian+Mono:wght@400;500&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -10,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #ff2a2a;
-  --primary-cta-text: #08090d;
-  --secondary-cta: #161820;
+  --primary-cta: #0D1530;
+  --primary-cta-text: #ffffff;
+  --secondary-cta: #16181D;
   --secondary-cta-text: #ffffff;
-  --background-accent: #ff695d;
+  --background-accent: #4D77BF;
 
-  --background: #08090d;
+  --background: #111214;
   --foreground: #ffffff;
-  --card: #131419;
+  --card: #151619;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -26,25 +25,25 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #131419;
-  --muted-foreground: #b0afad;
-  --accent: var(--background-accent);
-  --accent-foreground: #08090d;
-  --deep: #030406;
+  --muted: #16181D;
+  --muted-foreground: #BFC1C3;
+  --accent: #4D77BF;
+  --accent-foreground: #ffffff;
+  --deep: #0B0C0E;
   --deep-foreground: #ffffff;
-  --destructive: #e5484d;
-  --destructive-foreground: #161616;
-  --border: #222327;
-  --input: #2f3134;
-  --ring: var(--primary-cta);
-  --tint-1: #673832;
-  --tint-2: #402421;
-  --tint-3: #18191d;
+  --destructive: #4D77BF;
+  --destructive-foreground: #ffffff;
+  --border: #242629;
+  --input: #242629;
+  --ring: #4D77BF;
+  --tint-1: #0D1530;
+  --tint-2: #111820;
+  --tint-3: #16181D;
 
-  --font-heading: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-body: "Familjen Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Syne", "Inter", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
   --font-label: "Martian Mono", ui-monospace, Menlo, monospace;
-  --heading-weight: 400;
+  --heading-weight: 600;
   --heading-tracking: -0.035em;
   --heading-leading: 0.95;
   --text-display: clamp(3.5rem, 1.6rem + 7.8vw, 8.25rem);
@@ -126,14 +125,14 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "Familjen Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Plus Jakarta Sans", sans-serif;
     font-weight: 400;
     letter-spacing: -0.01em;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Syne", sans-serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
