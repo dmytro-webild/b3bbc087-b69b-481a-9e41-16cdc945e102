@@ -122,10 +122,10 @@ const TestimonialClientIndex = ({ label = "Clients", title, button, items = defa
             )}
           </div>
 
-          <div className="flex min-w-0 flex-col gap-[clamp(1.5rem,3vw,2.5rem)] lg:col-span-7">
-            <div className="min-h-[calc(var(--text-h3)*1.25*4)]">
+          <div className="flex min-w-0 flex-col gap-[clamp(1.25rem,3vw,2.5rem)] lg:col-span-7">
+            <div className="min-h-[clamp(7.5rem,18svh,11.5rem)]">
               <AnimatePresence mode="wait" initial={false}>
-                <motion.blockquote key={state.active} className="max-w-[36em] text-balance text-[length:var(--text-h3)] leading-[1.25] tracking-[-0.02em] [overflow-wrap:anywhere]">
+                <motion.blockquote key={state.active} className="max-w-[36em] text-balance text-[length:clamp(1.125rem,0.95rem+1vw,1.625rem)] leading-[1.3] tracking-[-0.02em] [overflow-wrap:anywhere] lg:text-[length:var(--text-h3)] lg:leading-[1.25]">
                   <div className="sr-only">{item.quote}</div>
                   <div aria-hidden="true" className="contents">
                     {words.map((word, i) => (

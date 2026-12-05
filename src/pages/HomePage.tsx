@@ -7,6 +7,7 @@ import FaqLogIndex from "@/components/sections/faq/FaqLogIndex";
 import ContactBeaconForm from "@/components/sections/contact/ContactBeaconForm";
 import TerrainDotStage from "@/components/kit/TerrainDotStage";
 import LoaderCrosshairLock from "@/components/loaders/LoaderCrosshairLock";
+import QuoteTransition from "@/components/sections/quote/QuoteTransition";
 
 export default function HomePage() {
   return (
@@ -44,6 +45,12 @@ export default function HomePage() {
           introDelay={1.6}
         />
       </div>
+
+      <QuoteTransition
+        number="01"
+        label="Philosophy"
+        quote="The most interesting ideas rarely arrive looking like the most sensible ones."
+      />
 
       <div id="services" data-webild-section="ServicesStackedChannels" data-webild-section-id="ServicesStackedChannels-1" data-section="services" className="relative z-10" data-terrain="valley">
         <ServicesStackedChannels
@@ -83,6 +90,12 @@ export default function HomePage() {
           }}
         />
       </div>
+
+      <QuoteTransition
+        number="02"
+        label="System Integration"
+        quote="The problem isn't a lack of marketing. It's a lack of integration."
+      />
 
       <div id="pricing" data-webild-section="PricingSpecSheet" data-webild-section-id="PricingSpecSheet-1" data-section="pricing" className="relative z-10" data-terrain="valley">
         <PricingSpecSheet
@@ -174,6 +187,12 @@ export default function HomePage() {
         />
       </div>
 
+      <QuoteTransition
+        number="03"
+        label="Culture & Growth"
+        quote="Good marketing borrows more from culture than from other marketing."
+      />
+
       <div id="gallery" data-webild-section="GallerySurveyStack" data-webild-section-id="GallerySurveyStack-1" data-section="gallery" className="relative z-10" data-terrain="valley" data-scene>
         <GallerySurveyStack
           label="Creative Tech & Search Proof"
@@ -228,6 +247,12 @@ export default function HomePage() {
           ]}
         />
       </div>
+
+      <QuoteTransition
+        number="04"
+        label="Synergy"
+        quote="Where creativity meets the mechanics of growth."
+      />
 
       <div id="testimonial" data-webild-section="TestimonialClientIndex" data-webild-section-id="TestimonialClientIndex-1" data-section="testimonial" className="relative z-10" data-terrain="valley">
         <TestimonialClientIndex
@@ -361,6 +386,13 @@ export default function HomePage() {
           errorText="Submission failed. Please try again."
         />
       </div>
+
+      <QuoteTransition
+        number="05"
+        label="Reflection"
+        quote="You made it this far. Curiosity looks good on you."
+        variant="footer"
+      />
     </>
   );
 }
